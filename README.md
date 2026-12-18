@@ -77,8 +77,8 @@ ARTEVIA-Gallery/
 
 | Peran | Username | Password |
 | --- | --- | --- |
-| Admin | [isi] | [isi] |
-| Pengunjung | [isi] | [isi] |
+| Admin | [admin] | [artevia123] |
+| Pengunjung | [email] | [password email] |
 
 ## Pembuat
 
