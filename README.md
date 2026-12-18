@@ -82,4 +82,4 @@ ARTEVIA-Gallery/
 
 ## Pembuat
 
-Novia Fitriandini, NIM [isi NIM], Offering [A/B/C]
+Novia Fitriandini, NIM [250911721625], Offering [B]
